@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "name": "2-1_読み手",
+   "text": "今日は、どんなことが気になっていますか。",
+   "speed": 0.95,
+   "sentence_gap": 0.6,
+   "speaker": 109,
+   "intonation": 0.8,
+   "pitch": -0.03
+  },
+  {
+   "name": "2-2_相談",
+   "text": "好きな人のメッセージが、既読のまま二日です。",
+   "speed": 0.95,
+   "sentence_gap": 0.6,
+   "speaker": 14
+  },
+  {
+   "name": "2-3_読み手",
+   "text": "それは気になりますよね。最後に送ったのは、どちらからですか。",
+   "speed": 0.95,
+   "sentence_gap": 0.6,
+   "speaker": 109,
+   "intonation": 0.8,
+   "pitch": -0.03
+  },
+  {
+   "name": "2-4_相談",
+   "text": "私です。週末に会えないか、聞きました。",
+   "speed": 0.95,
+   "sentence_gap": 0.6,
+   "speaker": 14
+  },
+  {
+   "name": "2-5_読み手",
+   "text": "誘ったあとの沈黙は、長く感じますね。いつもは、どのくらいで返事が来ますか。",
+   "speed": 0.95,
+   "sentence_gap": 0.6,
+   "speaker": 109,
+   "intonation": 0.8,
+   "pitch": -0.03
+  },
+  {
+   "name": "2-6_相談",
+   "text": "その日のうちには、来ます。",
+   "speed": 0.95,
+   "sentence_gap": 0.6,
+   "speaker": 14
+  }
+ ]
+}
