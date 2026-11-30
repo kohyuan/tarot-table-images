@@ -1,0 +1,123 @@
+{
+ "items": [
+  {
+   "name": "00_読み手",
+   "speaker": 14,
+   "text": "それは気になりますよね。最後に送ったのは、どちらからですか。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "小夜SAYO_a",
+   "speaker": 46,
+   "text": "好きな人のメッセージが、既読のまま二日です。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "小夜SAYO_b",
+   "speaker": 46,
+   "text": "私です。週末に会えないか、聞きました。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "春日部つむぎ_a",
+   "speaker": 8,
+   "text": "好きな人のメッセージが、既読のまま二日です。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "春日部つむぎ_b",
+   "speaker": 8,
+   "text": "私です。週末に会えないか、聞きました。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "四国めたん_a",
+   "speaker": 2,
+   "text": "好きな人のメッセージが、既読のまま二日です。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "四国めたん_b",
+   "speaker": 2,
+   "text": "私です。週末に会えないか、聞きました。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "九州そら_a",
+   "speaker": 16,
+   "text": "好きな人のメッセージが、既読のまま二日です。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "九州そら_b",
+   "speaker": 16,
+   "text": "私です。週末に会えないか、聞きました。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "雨晴はう_a",
+   "speaker": 10,
+   "text": "好きな人のメッセージが、既読のまま二日です。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "雨晴はう_b",
+   "speaker": 10,
+   "text": "私です。週末に会えないか、聞きました。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "猫使ビィ_おちつき_a",
+   "speaker": 59,
+   "text": "好きな人のメッセージが、既読のまま二日です。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "猫使ビィ_おちつき_b",
+   "speaker": 59,
+   "text": "私です。週末に会えないか、聞きました。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "WhiteCUL_a",
+   "speaker": 23,
+   "text": "好きな人のメッセージが、既読のまま二日です。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "WhiteCUL_b",
+   "speaker": 23,
+   "text": "私です。週末に会えないか、聞きました。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "東北ずん子_a",
+   "speaker": 107,
+   "text": "好きな人のメッセージが、既読のまま二日です。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  },
+  {
+   "name": "東北ずん子_b",
+   "speaker": 107,
+   "text": "私です。週末に会えないか、聞きました。",
+   "speed": 0.95,
+   "sentence_gap": 0.6
+  }
+ ]
+}
