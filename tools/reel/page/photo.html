@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><title>写真のカードのリール</title>
+<link rel="stylesheet" href="../node_modules/@fontsource/zen-old-mincho/500.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/zen-old-mincho/700.css">
+<link rel="stylesheet" href="../node_modules/@fontsource/zen-kaku-gothic-new/500.css">
+<style>
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #14182b; }
+  #sky { position: absolute; inset: 0; background: linear-gradient(to bottom, #0f1326 0%, #14182b 50%, #1d2140 100%); }
+  .abs { position: absolute; left: 0; top: 0; will-change: transform, opacity; }
+  .txt { word-break: auto-phrase; line-break: strict; text-wrap: balance; }
+  .ln { display: inline-block; white-space: nowrap; }
+  /* 上の一文（最初のコマから出しておく） */
+  .top { width: 1080px; text-align: center; font: 700 52px 'Zen Old Mincho', serif; letter-spacing: .08em; color: #ecd9a4; text-shadow: 0 0 24px rgba(236,217,164,.25); white-space: nowrap; }
+  .halo { width: 1300px; height: 1300px; border-radius: 50%; background: radial-gradient(circle, rgba(240,215,150,.30) 0%, rgba(240,215,150,.10) 38%, rgba(240,215,150,0) 68%); }
+  /* カード：見本（card-samples-v3-flip）と同じ 8:13。基準の大きさ 840x1365 で作り、縮めて置く */
+  .card { width: 840px; height: 1365px; transform-origin: 50% 50%; }
+  .card .side { position: absolute; inset: 0; border-radius: 42px; overflow: hidden; background: #0d1020; box-shadow: 0 4px 8px rgba(0,0,0,.4), 0 50px 100px -10px rgba(0,0,0,.6); }
+  .card .pic { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  /* 決まった加工：色合い（暖かい色を薄く重ねる） */
+  .card .tone { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255,214,150,.10), rgba(20,24,60,.12)); mix-blend-mode: soft-light; }
+  .card .veil { position: absolute; inset: 0; background: rgba(9,11,26,.8); }
+  .card .shade { position: absolute; left: 0; right: 0; bottom: 0; height: 44%; background: linear-gradient(180deg, rgba(9,11,26,0) 0%, rgba(9,11,26,.72) 52%, rgba(9,11,26,.94) 100%); }
+  .card .line { position: absolute; inset: 29px; border: 2.5px solid rgba(219,190,120,.78); border-radius: 24px; }
+  .card .sheen { position: absolute; inset: 0; background: linear-gradient(105deg, transparent 35%, rgba(255,245,215,.32) 50%, transparent 65%); mix-blend-mode: screen; }
+  .card .dark { position: absolute; inset: 0; background: rgba(9,11,26,.88); }
+  .pre { font: 500 34px 'Zen Old Mincho', serif; letter-spacing: .16em; color: #d9ceb0; opacity: .9; }
+  /* カードの表の下の一言 */
+  .ftxt { position: absolute; left: 70px; right: 70px; bottom: 92px; text-align: center; font-family: 'Zen Old Mincho', serif; color: #ecd9a4; }
+  .ftxt .pre { margin-bottom: 26px; }
+  .ftxt .w { font-weight: 500; font-size: 54px; line-height: 1.7; letter-spacing: .06em; }
+  /* 写真の上に出す話と一言（大きく読ませる） */
+  .over { position: absolute; left: 60px; right: 60px; top: 50%; transform: translateY(-50%); text-align: center; font-family: 'Zen Old Mincho', serif; color: #ecd9a4; }
+  .over .pre { margin-bottom: 44px; font-size: 38px; }
+  .over .ttl { font-weight: 700; font-size: 76px; letter-spacing: .1em; line-height: 1.4; }
+  .over .rule { width: 100px; height: 2px; background: rgba(219,190,120,.7); margin: 48px auto; }
+  .over .mem { font-weight: 500; font-size: 50px; line-height: 2; letter-spacing: .05em; color: #e9dfc2; }
+  .over .w { font-weight: 700; font-size: 74px; line-height: 1.7; letter-spacing: .06em; text-shadow: 0 0 30px rgba(236,217,164,.25); }
+  /* カードの裏（話） */
+  .btxt { position: absolute; left: 80px; right: 80px; top: 50%; transform: translateY(-50%); text-align: center; font-family: 'Zen Old Mincho', serif; color: #ecd9a4; }
+  .btxt .pre { margin-bottom: 52px; }
+  .btxt .ttl { font-weight: 500; font-size: 62px; letter-spacing: .1em; line-height: 1.4; }
+  .btxt .rule { width: 100px; height: 2px; background: rgba(219,190,120,.7); margin: 50px auto; }
+  .btxt .mem { font-weight: 500; font-size: 42px; line-height: 2; letter-spacing: .05em; color: #e3d8b8; }
+  .btxt .by { margin-top: 70px; font: 500 30px 'Zen Kaku Gothic New', sans-serif; letter-spacing: .12em; color: #a9a693; }
+  /* 終わりの呼びかけ */
+  .call { left: 60px; width: 960px; text-align: center; }
+  .call .c1 { font: 700 70px/1.55 'Zen Old Mincho', serif; letter-spacing: .06em; color: #f1e6cf; text-shadow: 0 0 24px rgba(230,207,156,.25); }
+  .call .c2 { margin-top: 56px; font: 500 44px/1.8 'Zen Kaku Gothic New', sans-serif; letter-spacing: .04em; color: #e9ecf5; }
+  .mote { width: 8px; height: 8px; border-radius: 50%; background: #f6dfa4; box-shadow: 0 0 10px 3px rgba(246,223,164,.6); }
+</style></head><body>
+<div id="sky"></div>
+<script src="params.js"></script>
+<script src="photo.js"></script>
+</body></html>
